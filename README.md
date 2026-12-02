@@ -4,7 +4,7 @@ This folder gets a new **order processor** through their first day at Ferrin, a 
 
 Ferrin and everyone in it are made up.
 
-## Set it up (pick one)
+## Set it up
 
 First, get the folder: click the green **Code** button, then **Download ZIP**, and unzip it.
 
@@ -26,11 +26,7 @@ First, get the folder: click the green **Code** button, then **Download ZIP**, a
 3. Once the project is made, open **Context** and add this whole folder. If it won't take a folder, add every file from every folder inside it.
 4. Start a chat with the first question below.
 
-### An AI that can open folders
-Open this folder and say, "Read AGENTS.md." Then start with the first question below.
-
-### No AI
-It's all plain text. Open [first-day.md](reference/first-day.md), and go through it one part at a time. When you need something, [this page](reference/CONTEXT.md) tells you which file has it.
+Not using a Claude project? See [Other ways to set it up](#other-ways-to-set-it-up) below.
 
 ## What to ask first
 
@@ -41,6 +37,14 @@ It's all plain text. Open [first-day.md](reference/first-day.md), and go through
 5. "Who do I go to if Dana's out?"
 
 Then ask it something it shouldn't know, like the door code. It should tell you that's not in the folder and send you to a person.
+
+## Other ways to set it up
+
+### An AI that can open folders
+Open this folder and say, "Read AGENTS.md." Then start with the first question below.
+
+### No AI
+It's all plain text. Open [first-day.md](reference/first-day.md), and go through it one part at a time. When you need something, [this page](reference/CONTEXT.md) tells you which file has it.
 
 ## How it's built
 
